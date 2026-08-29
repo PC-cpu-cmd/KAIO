@@ -1,5 +1,5 @@
 # ⚙️ KAIO (L)
-### The Ultimate Cross-Platform Personal AI Assistant — Inspired from the design made by FatihMakes 
+### The Ultimate Cross-Platform Personal AI Assistant — Inspired from the design made by FatihMakes(I have used the design and logic but have programmed the AI by myself) 
 
 A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
@@ -158,7 +158,4 @@ Originally Engineered by a developer building a real-world JARVIS-style assistan
 | Platform | Link |
 | --- | --- |
 | YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
-# KAIO
-#   K A I O 
- 
+| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) | --- Original Creator
